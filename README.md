@@ -63,7 +63,7 @@ To perceive the track, detect walls, and obey traffic rules, our system processe
 <table>
   <tr>
     <td width="170" align="center">
-      <img src="assets/team/member-ivan.jpg" alt="Ivan" width="215"/>
+      <img src="assets/team/ivan.jpg" alt="Ivan" width="215"/>
     </td>
     <td>
       <h3>Ivan Saint-Hilaire (<code>@10xIvanDev</code>)</h3>
